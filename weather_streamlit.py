@@ -11,6 +11,7 @@ Palaišana:
 from datetime import date, datetime, timedelta
 
 import pandas as pd
+import plotly.graph_objects as go
 import requests
 import streamlit as st
 
